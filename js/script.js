@@ -1,6 +1,9 @@
 const overview = document.querySelector(".overview");
 const username = "katielynn11";
-const reposList = document.querySelector(".repo-list");
+const reposList = document.querySelector(".repos-list");
+const allReposInfo = document.querySelector(".repos");
+const repoData = document.querySelector(".repo-data");
+
 
 const gitUserInfo = async function () {
   const userInfo = await fetch(`https://api.github.com/users/${username}`);
@@ -8,7 +11,9 @@ const gitUserInfo = async function () {
   displayUserInfo(data);
 };
 
+
 gitUserInfo();
+
 
 const displayUserInfo = function (data) {
   const div = document.createElement("div");
@@ -28,18 +33,69 @@ const displayUserInfo = function (data) {
   gitRepos();
 };
 
+
 const gitRepos = async function () {
-  const fetchRepos = await fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=100`);
+  const fetchRepos = await
+fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=100`);
   const repoData = await fetchRepos.json();
   displayRepos(repoData);
 };
+
 
 const displayRepos = function (repos) {
   for (const repo of repos) {
     const repoItem = document.createElement("li");
     repoItem.classList.add("repo");
     repoItem.innerHTML = `<h3>${repo.name}</h3>`;
-    repoItem.innerHTML = `<h2>${repo.name}</h2>`;
     reposList.append(repoItem);
   }
 };
+
+
+reposList.addEventListener("click", function (e) {
+  if (e.target.matches("h3")) {
+    const repoName = e.target.innerText;
+    getRepoInfo(repoName);
+  }
+});
+
+
+  const getRepoInfo = async function (repoName) {
+    const fetchInfo = await
+  fetch(`https://api.github.com/repos/${username}/${repoName}`);
+    const repoInfo = await fetchInfo.json();
+    console.log(repoInfo);
+
+
+    const fetchLanguages = await fetch(repoInfo.languages_url);
+    const languageData = await fetchLanguages.json();
+
+
+    const languages = [];
+    for (const language in languageData) {
+      languages.push(language);
+    }
+
+
+    showRepoInfo(repoInfo, languages);
+  };
+
+
+  const showRepoInfo = function (repoInfo, languages) {
+    repoData.innerHTML = "";
+    repoData.classList.remove("hide");
+    allReposInfo.classList.add("hide");
+
+
+    const div = document.createElement("div");
+    div.innerHTML = `
+    <h2>Name: ${repoInfo.name}</h2>
+      <p>Description: ${repoInfo.description}</p>
+      <p>Default Branch: ${repoInfo.default_branch}</p>
+      <p>Languages: ${languages.join(",")}</p>
+      <a class="visit" href="${repoInfo.html_url}" target="_blank" rel="noreferrer noopener">View Repo on GitHub!</a>
+      `;
+
+
+      repoData.append(div);
+  };
