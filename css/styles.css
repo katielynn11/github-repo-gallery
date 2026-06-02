@@ -166,7 +166,7 @@ section.repo-data {
   padding: 2em;
 }
 
-.repo-list {
+.repos-list {
   width: 100%;
   display: flex;
   flex-wrap: wrap;
@@ -174,7 +174,7 @@ section.repo-data {
   align-items: flex-start;
 }
 
-.repo-list li {
+.repos-list li {
   width: 90%;
   margin: 1em 0;
   border: 1px solid #F7614A;
@@ -182,23 +182,23 @@ section.repo-data {
   padding: 0.5em;
 }
 
-.repo-list li:hover {
+.repos-list li:hover {
   border: 1px solid #f12505;
   cursor: pointer;
 }
 
-.repo-list h2 {
+.repos-list h2 {
   text-align: left;
   margin: 0;
   padding: 10px;
 }
 
-.repo-list h2:hover {
+.repos-list h2:hover {
   cursor: pointer;
   text-decoration: underline;
 }
 
-.repo-list p {
+.repos-list p {
   padding: 0em 0.5em;
   margin: 0.5em 0;
 }
@@ -247,11 +247,11 @@ section.repo-data {
     text-align: left;
   }
 
-  .repo-list {
+  .repos-list {
     justify-content: space-between;
   }
 
-  .repo-list li {
+  .repos-list li {
     width: 48%;
   }
 }
@@ -263,7 +263,7 @@ section.repo-data {
 }
 
 @media (min-width: 1200px) {
-  .repo-list li {
+  .repos-list li {
     width: 30%;
   }
 }
