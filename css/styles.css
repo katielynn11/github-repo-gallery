@@ -8,7 +8,7 @@ body {
   justify-content: center;
   margin: 0;
   font-family: "Open Sans", sans-serif;
-  background-color: #fbf9de;
+  background-color: #ff99bb;
   color: #333;
   font-size: 16px;
 }
@@ -28,7 +28,7 @@ body {
 }
 
 .fa-github-alt {
-  color: #f86d58;
+  color: #ff99bb;
 }
 
 img {
@@ -43,7 +43,7 @@ h1 {
   font-size: 3.5em;
   text-align: center;
   font-family: "Oswald", sans-serif;
-  background-color: #483978;
+  background-color: #ff0055;
   color: #fff;
   text-transform: uppercase;
   border-top-left-radius: 20px;
@@ -53,7 +53,7 @@ h1 {
 .badge {
   height: 80px;
   width: 50px;
-  background-color: grey;
+  background-color: #ff99bb;
   z-index: 98;
   margin-bottom: -35px;
   margin-top: 10px;
@@ -65,7 +65,7 @@ h1 {
 .circle {
   width: 20px;
   height: 20px;
-  background-color: #483978;
+  background-color: #ff0055;
   border-radius: 100%;
   z-index: 99;
   align-self: center;
@@ -82,7 +82,7 @@ h2 {
   width: 100%;
   text-align: center;
   font-size: 20px;
-  color: #F7614A;
+  color: #ff99bb;
 }
 
 ul {
@@ -109,7 +109,7 @@ ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  background-color: #483978;
+  background-color: #ff0055;
   color: white;
   font-size: 18px;
   padding-bottom: 2em;
@@ -137,7 +137,7 @@ ul {
   width: 100%;
   margin: 0;
   padding: 0;
-  border-bottom: 1px solid #9b8dc9;
+  border-bottom: 1px solid #ff99bb;
   padding-bottom: 19px;
 }
 
@@ -147,12 +147,12 @@ ul {
   margin-top: 1em;
   padding: 1em;
   margin-bottom: 1em;
-  border: 2px solid #483978;
+  border: 2px solid #ff0055;
   border-radius: 15px;
 }
 
 section.repo-data {
-  background-color: #fff;
+  background-color: #ff99bb;
   padding: 2em;
   padding-bottom: 1em;
 }
@@ -161,7 +161,7 @@ section.repo-data {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  background-color: #fff;
+  background-color: #ff99bb;
   margin-top: 0;
   padding: 2em;
 }
@@ -177,13 +177,13 @@ section.repo-data {
 .repos-list li {
   width: 90%;
   margin: 1em 0;
-  border: 1px solid #F7614A;
+  border: 1px solid #ffccdd;
   border-radius: 15px;
   padding: 0.5em;
 }
 
 .repos-list li:hover {
-  border: 1px solid #f12505;
+  border: 1px solid #ff0055;
   cursor: pointer;
 }
 
@@ -214,24 +214,24 @@ section.repo-data {
 .repo-data .visit {
   text-decoration: none;
   max-width: 200px;
-  color: #fff;
+  color: #ffccdd;
   padding: 0.75em;
   margin-top: 2em;
   cursor: pointer;
   display: block;
-  background-color: #483978;
-  border: 1px solid #483978;
+  background-color: #ff99bb;
+  border: 1px solid #ff99bb;
   border-radius: 20px;
 }
 
 .repo-data .visit:hover {
-  background-color: #2f2550;
-  border: 1px solid #ccc;
+  background-color: #ff0055;
+  border: 1px solid #ffccdd;
 }
 
 .button-container {
   width: 100%;
-  background-color: #fff;
+  background-color: #ffccdd;
   padding-left: 2em;
   padding-bottom: 2em;
 }
